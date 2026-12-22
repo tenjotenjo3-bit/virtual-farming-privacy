@@ -2,7 +2,7 @@
 
 **Effective date: December 22, 2026**
 
-Virtual Farming is a farming RPG and economy bot developed by Tenjo for the Root platform.
+Virtual Farming is a farming RPG and economy bot developed by Tenjo for the Root platform. 
 
 ## 1. Information We Collect
 
